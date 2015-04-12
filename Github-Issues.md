@@ -1,0 +1,1 @@
+In this project, Github Issues are used not only to track issues and bugs relative to this project, but also the creation, suggestion, and completion tracking of features. A feature is added to Github Issues and can by closed and marked complete when the feature is fully implemented into the program.
