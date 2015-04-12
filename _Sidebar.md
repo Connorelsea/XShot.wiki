@@ -1,3 +1,3 @@
 - [[Home]]
 - Application Design
-  - [[Selection-Supplier]]
+  - [[Selection Supplier]]
