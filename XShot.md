@@ -1,0 +1,1 @@
+XShot is a simple, open-source, Java 8-based, screenshot program with a multitude of interesting features created by Elsea Labs. Some of these features include full multi-monitor support, free-form captures, rapid capture, pre-defined areas, axis-locking, undo, cursor zoom, and picture annotations.
