@@ -1,4 +1,10 @@
 - [[Home]]
+  - [[XShot]]
+  - [[License]]
+- Github
+  - [[Github Issues]]
+  - [[Github Wiki]]
+  - [[Contributing to XShot]]
 - Application Design
   - [[Design Principles]]
   - [[Selection Supplier]]
