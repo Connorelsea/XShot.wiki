@@ -2,9 +2,9 @@
 A full list of features can be found here. Features are also tracked more specifically in the Issues section of this Github project.
 
 - Free-Form Capture
+- Timed Capture
 - Rapid Capture
 - Saving of Pre-Defined Areas
-- Timed Capture
 - Re-size image after capture
     * You can even extend your image outwards to include areas of your screen that were not in the picture when you originall took it.
 - Cancel capture during dragging
