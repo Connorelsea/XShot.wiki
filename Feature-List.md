@@ -5,6 +5,8 @@ A full list of features can be found here. Features are also tracked more specif
 - Timed Capture
 - Rapid Capture
 - Saving of Pre-Defined Areas
+- Upload to Imgur (automatic toggle available)
+- Copy image file to clipboard (automatic toggle available)
 - Re-size image after capture
     * You can even extend your image outwards to include areas of your screen that were not in the picture when you original took it.
 - Cancel capture during dragging
