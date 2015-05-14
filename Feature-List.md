@@ -3,6 +3,8 @@ A full list of features can be found here. Features are also tracked more specif
 
 Features that are bolded are currently fully implemented. Other non-bolded features may be implemented and usable, but not fully functional.
 
+## Planned Feature List
+
 **- Free-Form Capture**
 **- Timed Capture**
 - Rapid Capture
