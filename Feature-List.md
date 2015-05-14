@@ -1,6 +1,8 @@
 # Feature List
 A full list of features can be found here. Features are also tracked more specifically in the Issues section of this Github project.
 
+Features that are bolded are currently fully implemented. Other non-bolded features may be implemented and usable, but not fully functional.
+
 **- Free-Form Capture**
 **- Timed Capture**
 - Rapid Capture
