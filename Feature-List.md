@@ -18,5 +18,10 @@ Features that are bolded are currently fully implemented. Other non-bolded featu
 - **Free-Form Selection Undo**
     * Press "k" while dragging to quickly cancel your selection and restart.
 - Cursor Zoom
-- Annotations (Drawing, Text, etc)
+- Annotations
+  * Arrows
+  * Shapes
+  * Pen Drawing
+  * Watermark/Images
+  * Text
 - **Various Export Formats**
