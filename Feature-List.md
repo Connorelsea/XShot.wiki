@@ -5,11 +5,11 @@ Features that are bolded are currently fully implemented. Other non-bolded featu
 
 ## Planned Feature List
 
+- Upload to Imgur (automatic toggle available)
 **- Free-Form Capture**
 **- Timed Capture**
 - Rapid Capture
 - Saving of Pre-Defined Areas
-- Upload to Imgur (automatic toggle available)
 - Copy image file to clipboard (automatic toggle available)
 - **Re-size image after capture**
     * You can even extend your image outwards to include areas of your screen that were not in the picture when you original took it.
