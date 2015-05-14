@@ -6,8 +6,8 @@ Features that are bolded are currently fully implemented. Other non-bolded featu
 ## Planned Feature List
 
 - Upload to Imgur (automatic toggle available)
-**- Free-Form Capture**
-**- Timed Capture**
+- **Free-Form Capture**
+- **Timed Capture**
 - Rapid Capture
 - Saving of Pre-Defined Areas
 - Copy image file to clipboard (automatic toggle available)
