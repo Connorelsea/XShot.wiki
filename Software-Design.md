@@ -12,6 +12,9 @@ Both Driver and Program are contained in the [com.elsealabs.xshot.program](https
 #### Program
 The Program class is a representation of the program as a whole. it holds all relevant objects and handles program startup.
 
+## Views and View Management
+###### XSHOT MVC AND COMPONENT SYSTEMS
+
 #### View Manager
 The View Manager is a singleton object that contains all of the views. If needed in the future, Views will be able to easily access information about each other.
 
