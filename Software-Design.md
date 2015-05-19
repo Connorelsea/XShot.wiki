@@ -4,7 +4,7 @@ Reading through the list of classes below and their descriptions should familiar
 # Classes
 
 ## Driver and Startup
-###### HOW XSHOT HANDLES STARTUP
+###### PROGRAM STARTUP, INITIALIZATION
 
 #### Driver
 Both Driver and Program are contained in the [com.elsealabs.xshot.program](https://github.com/Connorelsea/XShot/tree/master/src/main/java/com/elsealabs/xshot/program) package. The Driver class is not a representation of anything and exists solely to hold the main method, which then launches the Program representation defined by the Program class. The Driver exists so that, even if the Program class or its implementation changes dramatically in the future, the entry point to the entire program can be easily found.
@@ -13,7 +13,7 @@ Both Driver and Program are contained in the [com.elsealabs.xshot.program](https
 The Program class is a representation of the program as a whole. it holds all relevant objects and handles program startup.
 
 ## Views and View Management
-###### XSHOT MVC AND COMPONENT SYSTEMS
+###### MVC, VIEWS, ORGANIZATION, AND COMPONENT SYSTEMS
 
 #### View Manager
 The View Manager is a singleton object that contains all of the views. If needed in the future, Views will be able to easily access information about each other.
