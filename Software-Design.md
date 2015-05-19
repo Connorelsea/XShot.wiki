@@ -1,4 +1,4 @@
-## How to Read
+## Introduction
 Reading through the list of classes below and their descriptions should familiarize you with the software design of the XShot application. The list is good for keeping up with ideas and letting contributors easily learn or critique the design patterns used.
 
 ## Classes
