@@ -4,7 +4,7 @@ Reading through the list of classes below and their descriptions should familiar
 # Classes
 
 ## Driver and Startup
-##### How XShot handles startup
+###### HOW XSHOT HANDLES STARTUP
 
 #### Driver
 Both Driver and Program are contained in the [com.elsealabs.xshot.program](https://github.com/Connorelsea/XShot/tree/master/src/main/java/com/elsealabs/xshot/program) package. The Driver class is not a representation of anything and exists solely to hold the main method, which then launches the Program representation defined by the Program class. The Driver exists so that, even if the Program class or its implementation changes dramatically in the future, the entry point to the entire program can be easily found.
