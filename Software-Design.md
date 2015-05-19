@@ -27,3 +27,9 @@ View implementations are stored in [com.elsealabs.xshot.graphics.views](https://
 
 #### Component
 A component is any child part of a view that is complicated enough to be brought into its own class. There is no regulation as to what these are implemented as and there is no abstract class or interface defining what standards these must meet because they can be very different. This is more of a way to group relevant information than completely abstract out this facet of the program.
+
+## View Capture
+###### VIEWING CAPTURE, SCALING, ANNOTATIONS, AND MORE
+
+#### Scale
+In order to allow zooming, multiple parts of the system must be affected by the same scale variable. For example, the coordinates of a mouse click have to be scaled, as well
