@@ -9,3 +9,4 @@ An implementation of View Abstract, such as View Capture, contains a JFrame obje
 View implementations are stored in [com.elsealabs.xshot.graphics.views](https://github.com/Connorelsea/XShot/tree/master/src/main/java/com/elsealabs/xshot/graphics/views).
 
 #### Component
+A component is any child part of a view that is complicated enough to be brought into its own class. There is no regulation as to what these are implemented as and there is no abstract class or interface defining what standards these must meet because they can be very different. This is more of a way to group relevant information than completely abstract out this facet of the program.
