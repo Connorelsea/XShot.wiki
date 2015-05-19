@@ -7,6 +7,6 @@
   - [[Contributing to XShot]]
 - Application Design
   - [[Design Principles]]
-  - [[Selection Supplier]]
+  - [[Software Design]]
 - Features
   - [[Feature List]]
