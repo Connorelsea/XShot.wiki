@@ -6,6 +6,7 @@ Features that are bolded are currently fully implemented. Other non-bolded featu
 ## Planned Feature List
 
 - Upload to Imgur (automatic toggle available)
+- Optional portable file structure
 - **Free-Form Capture**
 - **Timed Capture**
 - Rapid Capture
