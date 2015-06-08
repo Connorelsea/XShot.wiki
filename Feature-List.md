@@ -11,6 +11,8 @@ Features that are bolded are currently fully implemented. Other non-bolded featu
 - Rapid Capture
 - Saving of Pre-Defined Areas
 - Copy image file to clipboard (automatic toggle available)
+- Toggle how XShot opens
+    * Have it open to the main menu, or straight to the free-form tool. This allows power user to speed up the process of taking a screen capture even more.
 - **Re-size image after capture**
     * You can even extend your image outwards to include areas of your screen that were not in the picture when you original took it.
 - **Free-Form Selection Axis Locking**
